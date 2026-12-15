@@ -1,0 +1,6 @@
+# P_MPa  T_total_Nm  F_brake_N  stop_time_s  stop_dist_m  status
+  2.00    7085.04   13495.32        nan        nan # Runaway
+  4.00   14141.29   26935.80     26.780    223.440 # Berhenti
+  6.00   21197.54   40376.27     10.820     91.664 # Berhenti
+  8.00   28253.79   53816.74      6.820     58.207 # Berhenti
+ 10.00   35310.04   67257.21      5.000     42.926 # Berhenti
